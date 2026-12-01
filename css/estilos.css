@@ -1,0 +1,429 @@
+/* ESTILOS GENERALES */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f7ff;
+    color: #0b1f3a;
+    margin: 0;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header h1 a {
+    color: #1677ff;
+    text-decoration: none;
+}
+
+header h1 a:hover {
+    color: #0b1f3a;
+}
+
+/* NAVEGACIÓN */
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #0b1f3a;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #1677ff;
+}
+
+/* SECCIONES */
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+/* PRESENTACIÓN */
+.inicio,
+.nosotros {
+    background-color: #dceeff;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: left;
+    gap: 30px;
+}
+
+.inicio div {
+    flex: 1;
+}
+
+.inicio img {
+    width: 35%;
+    max-width: 450px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.nosotros div {
+    width: 40%;
+}
+
+.nosotros img {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* TARJETAS */
+.contenedor {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+article {
+    background-color: white;
+    padding: 20px;
+    margin: 10px;
+    flex: 1 1 220px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+}
+
+article img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* CURSOS */
+.cursos-inicio {
+    background-color: #dceeff;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    background-color: #1677ff;
+    color: white;
+    padding: 12px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.boton:hover {
+    background-color: #0b1f3a;
+}
+
+.boton-secundario {
+    background-color: #0b1f3a;
+    margin-left: 10px;
+}
+
+/* INVITACIÓN FINAL */
+.invitacion {
+    background-color: #1677ff;
+    color: white;
+}
+
+.invitacion .boton {
+    background-color: white;
+    color: #1677ff;
+}
+
+/* FORMULARIO */
+.formulario-contenedor {
+    background-color: white;
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.formulario-contenedor form {
+    width: 100%;
+}
+
+.formulario-contenedor label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.formulario-contenedor input,
+.formulario-contenedor textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.formulario-contenedor textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.formulario-contenedor input:focus,
+.formulario-contenedor textarea:focus {
+    outline: none;
+    border-color: #1677ff;
+}
+
+.formulario-contenedor small {
+    display: block;
+    color: red;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+.formulario-contenedor .valido {
+    border: 2px solid green;
+}
+
+.formulario-contenedor .invalido {
+    border: 2px solid red;
+}
+
+/* BOTÓN DEL FORMULARIO */
+.formulario-contenedor button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background-color: #1677ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.formulario-contenedor button:hover {
+    background-color: #0b1f3a;
+}
+
+/* BANNER */
+.banner {
+    display: none;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: #dceeff;
+    color: #0b1f3a;
+    text-align: center;
+}
+
+/* PREGUNTAS FRECUENTES */
+.ayuda {
+    background-color: white;
+    padding: 20px;
+    margin: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.ayuda h3 {
+    background-color: #dceeff;
+    color: #0b1f3a;
+    padding: 15px;
+    margin: 12px 0 0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.ayuda h3:nth-of-type(2) {
+    background-color: #c5e2ff;
+}
+
+.ayuda h3:nth-of-type(3) {
+    background-color: #a8d4ff;
+}
+
+.ayuda h3:hover {
+    background-color: #1677ff;
+    color: white;
+}
+
+.ayuda h3 + p {
+    background-color: white;
+    padding: 15px;
+    margin: 0;
+    border-radius: 0 0 8px 8px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #0b1f3a;
+    color: white;
+    padding: 30px 20px 10px;
+}
+
+.footer-contenedor {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-contenedor div {
+    flex: 1;
+    min-width: 180px;
+}
+
+.footer-contenedor h3 {
+    color: #42c6ff;
+}
+
+.footer-contenedor p {
+    line-height: 1.6;
+}
+
+.footer-contenedor a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer-contenedor a:hover {
+    color: #42c6ff;
+}
+
+.footer-final {
+    text-align: center;
+    border-top: 1px solid #52677f;
+    margin-top: 25px;
+    padding-top: 10px;
+}
+
+/* ANIMACIONES */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.inicio img,
+.nosotros img {
+    animation: aparecer 1.5s;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .inicio,
+    .nosotros {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .inicio img,
+    .nosotros img {
+        width: 70%;
+    }
+
+    .nosotros div {
+        width: 100%;
+    }
+
+    .contenedor {
+        flex-direction: column;
+    }
+
+    .formulario-contenedor {
+        padding: 20px;
+    }
+
+    .footer-contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .boton-secundario {
+        margin-left: 0;
+    }
+}
+
+/* DISEÑO PARA CELULARES */
+@media (max-width: 480px) {
+
+    header {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .inicio img,
+    .nosotros img {
+        width: 100%;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .formulario-contenedor {
+        padding: 15px;
+        margin: 15px auto;
+    }
+
+    .formulario-contenedor input,
+    .formulario-contenedor textarea {
+        font-size: 14px;
+    }
+
+    .formulario-contenedor button {
+        padding: 12px;
+    }
+
+    .ayuda {
+        margin: 10px;
+    }
+}

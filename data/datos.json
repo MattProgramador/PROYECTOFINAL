@@ -1,0 +1,24 @@
+{
+    "cursos": [
+        {
+            "nombre": "Matemática",
+            "descripcion": "Refuerza tus conocimientos matemáticos.",
+            "precio": "S/ 30"
+        },
+        {
+            "nombre": "Comunicación",
+            "descripcion": "Mejora tu comprensión lectora y escritura.",
+            "precio": "S/ 25"
+        },
+        {
+            "nombre": "Física",
+            "descripcion": "Aprende los principios fundamentales de la física.",
+            "precio": "S/ 30"
+        },
+        {
+            "nombre": "Química",
+            "descripcion": "Conoce y comprende los conceptos de química.",
+            "precio": "S/ 25"
+        }
+    ]
+}

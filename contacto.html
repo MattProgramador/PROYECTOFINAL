@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Aprende Más Con Menos</title>
+    <meta name="description" content="Contacta con Aprende Más Con Menos y recibe información sobre nuestros cursos.">
+    <meta name="keywords" content="contacto, academia, cursos, consultas, inscripciones">
+
+    <link rel="stylesheet" href="css/estilos.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/efectos.js" defer></script>
+    <script src="js/validacion.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1><a href="index.html">🎓 Aprende Más Con Menos</a></h1>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PRESENTACIÓN -->
+        <section class="inicio">
+
+            <div>
+                <h2>Estamos aquí para ayudarte</h2>
+
+                <p>
+                    ¿Tienes dudas sobre nuestros cursos o precios?
+                    Comunícate con nosotros y resolveremos tus consultas.
+                </p>
+
+                <a href="#formulario" class="boton">Enviar consulta</a>
+            </div>
+
+            <img src="img/contacto.png" alt="Atención al estudiante">
+
+        </section>
+
+        <!-- INFORMACIÓN DE CONTACTO -->
+        <section>
+
+            <h2>Comunícate con nosotros</h2>
+
+            <div class="contenedor">
+
+                <article>
+                    <h3>Correo electrónico</h3>
+                    <p>contacto@tudominio.com</p>
+                </article>
+
+                <article>
+                    <h3>Redes sociales</h3>
+                    <p>Síguenos para conocer nuestras novedades y promociones.</p>
+                </article>
+
+                <article>
+                    <h3>Atención al estudiante</h3>
+                    <p>Estamos disponibles para resolver tus consultas.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULARIO -->
+        <section class="cursos-inicio">
+
+            <h2>Envíanos un mensaje</h2>
+
+            <p>Completa el formulario y déjanos conocer tu consulta.</p>
+
+            <div class="formulario-contenedor">
+
+                <div id="banner" class="banner"></div>
+
+                <form id="formulario">
+
+                    <label for="nombre">Nombres y apellidos:</label>
+                    <input type="text" id="nombre" required>
+                    <small id="errorNombre"></small>
+
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" required>
+                    <small id="errorCorreo"></small>
+
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" required>
+                    <small id="errorTelefono"></small>
+
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" required></textarea>
+                    <small id="errorMensaje"></small>
+
+                    <button type="submit">Enviar mensaje</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- PASOS PARA INSCRIBIRSE -->
+        <section>
+
+            <h2>¿Cómo puedes inscribirte?</h2>
+
+            <div class="contenedor">
+
+                <article>
+                    <h3>1. Elige tu curso</h3>
+                    <p>Revisa nuestros cursos y selecciona uno.</p>
+                </article>
+
+                <article>
+                    <h3>2. Contáctanos</h3>
+                    <p>Envíanos tus consultas mediante el formulario.</p>
+                </article>
+
+                <article>
+                    <h3>3. Comienza a aprender</h3>
+                    <p>Recibe orientación para iniciar tus clases.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section class="ayuda">
+
+            <h2>Preguntas frecuentes</h2>
+
+            <h3>¿Qué cursos ofrecen?</h3>
+            <p>Ofrecemos Matemática, Comunicación, Física y Química.</p>
+
+            <h3>¿Cómo puedo conocer los precios?</h3>
+            <p>Puedes consultar los precios en nuestra sección de Cursos.</p>
+
+            <h3>¿Cómo puedo solicitar información?</h3>
+            <p>Puedes completar nuestro formulario de contacto.</p>
+
+            <a href="cursos.html" class="boton">Ver nuestros cursos</a>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <div class="footer-contenedor">
+
+            <div>
+                <h3>🎓 Aprende Más Con Menos</h3>
+                <p>Educación accesible y de calidad para todos los estudiantes.</p>
+            </div>
+
+            <div>
+                <h3>Enlaces rápidos</h3>
+                <a href="index.html">Inicio</a>
+                <a href="cursos.html">Cursos</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+
+            <div>
+                <h3>Nuestros cursos</h3>
+                <a href="cursos.html">Matemática</a>
+                <a href="cursos.html">Comunicación</a>
+                <a href="cursos.html">Física</a>
+                <a href="cursos.html">Química</a>
+            </div>
+
+            <div>
+                <h3>Contáctanos</h3>
+                <p>contacto@tudominio.com</p>
+
+                <h3>Síguenos</h3>
+                <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+            </div>
+
+        </div>
+
+        <div class="footer-final">
+            <p>© 2026 Aprende Más Con Menos. Todos los derechos reservados.</p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
