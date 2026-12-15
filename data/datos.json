@@ -1,0 +1,32 @@
+{
+    "cursos": [
+        {
+            "nombre": "Matemática",
+            "icono": "🧮",
+            "imagen": "img/matematica.png",
+            "descripcion": "Refuerza tus conocimientos en operaciones, álgebra y razonamiento matemático.",
+            "precio": "S/ 30"
+        },
+        {
+            "nombre": "Comunicación",
+            "icono": "📖",
+            "imagen": "img/comunicacion.png",
+            "descripcion": "Mejora tu comprensión lectora, escritura y expresión.",
+            "precio": "S/ 25"
+        },
+        {
+            "nombre": "Física",
+            "icono": "⚛️",
+            "imagen": "img/fisica.png",
+            "descripcion": "Aprende los fundamentos de la física y resuelve problemas.",
+            "precio": "S/ 30"
+        },
+        {
+            "nombre": "Química",
+            "icono": "🧪",
+            "imagen": "img/quimica.png",
+            "descripcion": "Conoce los principios de la química y sus aplicaciones.",
+            "precio": "S/ 25"
+        }
+    ]
+}
